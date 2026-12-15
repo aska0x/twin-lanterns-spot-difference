@@ -131,7 +131,8 @@ function drawFooter(ctx, game, level) {
     ctx.fillStyle = '#5c3a21'; ctx.fillRect(x - 6, y - 20, 12, 5); ctx.fillRect(x - 6, y + 15, 12, 5);
     if (lit) { ctx.fillStyle = 'rgba(255,201,77,0.22)'; ctx.beginPath(); ctx.arc(x, y, 24, 0, Math.PI * 2); ctx.fill(); }
   });
-  text(ctx, 'Hints left: ' + game.hintsLeft + '  (H)', 640, y + 6, 19, INK, 'center');
+  text(ctx, 'Found ' + game.found.size + ' of ' + level.diffs.length +
+    '  ·  Hints left: ' + game.hintsLeft + '  (H)', 640, y + 6, 19, INK, 'center');
   text(ctx, game.combo > 1 ? 'Combo x' + game.combo + '!' : 'Click a difference · arrows + Enter · twin lens follows your mouse',
     1256, y + 6, 17, game.combo > 1 ? GOLD : '#b9b3e0', 'right', 'normal');
   text(ctx, 'Mistakes: ' + game.mistakes, 24, 706, 16, '#b9b3e0', 'left', 'normal');
